@@ -1,0 +1,21 @@
+h1{
+    height: 100px;
+   text-align: center;
+   background-color: antiquewhite; 
+   border: 10px double aqua;
+   padding: 40px;
+   padding-top: 3 0px;
+   padding-bottom: 10px;
+}
+/* div{
+    height: 100px;
+    width: 100px;
+    background-color: aquamarine;
+    border-width: 2px;
+    border-color: brown;
+    border-style: dashed;
+    text-align: center;
+    padding-top: 50px; */
+div{
+    height: 100px; width: 100px; background-color: green; border-radius: 50%;
+}
